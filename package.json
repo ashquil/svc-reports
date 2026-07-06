@@ -1,0 +1,9 @@
+{
+  "name": "svc-reports",
+  "version": "2.1.0",
+  "description": "Scheduled report rendering and delivery",
+  "main": "index.js",
+  "dependencies": {
+    "js-yaml": "^4.1.0"
+  }
+}
